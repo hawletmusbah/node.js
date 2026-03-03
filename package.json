@@ -1,0 +1,15 @@
+{
+  "name": "student",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "src/demo.js",
+  "scripts": {
+    "start": "node src/demo.js"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}
